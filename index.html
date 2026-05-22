@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Web App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-app">
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter location (e.g., Hanoi)...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div id="loading" class="status-text hidden">Fetching weather data...</div>
+        <div id="error" class="status-text hidden">Location not found or network error!</div>
+
+        <div id="weather-current" class="current-container hidden">
+            <h1 id="cityName">Hanoi</h1>
+            <div class="main-info">
+                <span id="currentTemp" class="temp-display">28°C</span>
+                <span id="weatherDesc" class="desc-display">Sunny</span>
+            </div>
+            <div class="details-grid">
+                <div class="detail-item">💨 Wind Speed: <span id="windSpeed">0 km/h</span></div>
+                <div class="detail-item">💧 Humidity: <span id="humidity">0%</span></div>
+            </div>
+        </div>
+
+        <div id="weather-hourly" class="hourly-container hidden">
+            <h3>Next 24 Hours</h3>
+            <div class="hourly-scroll" id="hourlyList">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
